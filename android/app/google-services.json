@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "685858994810",
+    "firebase_url": "https://journal-99516-default-rtdb.firebaseio.com",
+    "project_id": "journal-99516",
+    "storage_bucket": "journal-99516.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:685858994810:android:7ccb2870e0e75f726f99c3",
+        "android_client_info": {
+          "package_name": "com.example.journal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFcOFywpxWZPktfPqHoNm-enUDAUS35G8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
